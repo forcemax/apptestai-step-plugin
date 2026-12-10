@@ -59,7 +59,7 @@
     <dependency>
       <groupId>org.jenkins-ci.plugins.workflow</groupId>
       <artifactId>workflow-support</artifactId>
-      <version>2.0</version>
+      <version>839.v35e2736cfd5c</version>
     </dependency>
     <dependency>
       <groupId>org.jenkins-ci.plugins</groupId>
